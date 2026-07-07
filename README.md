@@ -10,7 +10,7 @@
 
 ### Languages & Tools
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,next,nodejs,express,python,blender,git,github,docker,aws,linux,mysql,mongodb,tailwind,vscode" alt="Skills"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,next,nodejs,express,python,blender,git,github,docker,aws,linux,mysql,mongodb,tailwind,vscode,opencv,pytorch" alt="Skills"/>
 </p>
 
 ---
