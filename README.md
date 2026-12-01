@@ -34,13 +34,13 @@
 
 ## Featured Projects
 
-**[Veridex](https://github.com/DevaanshKathuria/Veridex)**:
+**[Veridex](https://github.com/DevaanshKathuria/Veridex)**
 
 
 Real-time claim verification platform. Extracts atomic claims from text, retrieves evidence with hybrid BM25 + vector search, reranks with a cross-encoder, classifies stance with NLI, and streams per-claim verdicts to the browser. Four services (Next.js, Express, FastAPI, BullMQ worker) with an evaluation suite: hybrid retrieval plus reranking improved MRR by 75% over dense-only on a 30-claim benchmark.
 `Python` `FastAPI` `TypeScript` `Next.js` `Express` `MongoDB` `Redis` `BullMQ` `Pinecone` `Elasticsearch` `Docker`
 
-**[GitPulse](https://github.com/DevaanshKathuria/GitPulse)**:
+**[GitPulse](https://github.com/DevaanshKathuria/GitPulse)**
 
 
 Semantic code intelligence platform with hybrid search, AST parsing, PR risk scoring and contributor analytics, built on an async BullMQ ingestion pipeline. Vector search reached 95% Recall@5 on a 20-query labeled benchmark.
