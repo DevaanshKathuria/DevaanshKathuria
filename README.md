@@ -63,7 +63,3 @@ Semantic code intelligence platform with hybrid search, AST parsing, PR risk sco
 Also learning: LangChain, LangGraph, GCP, LLM evals
 
 ---
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=devaanshkathuria&theme=github-dark-blue&hide_border=true" height="180" alt="Streak Graph"/>
-</p>
