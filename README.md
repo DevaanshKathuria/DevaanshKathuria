@@ -5,7 +5,7 @@
 <p align="center">
   CS (AI/ML) student at Newton School of Technology (ADYPU Pune) building LLM-powered systems and backends in Python and TypeScript.
   <br/>
-  Pune, India (IST) | Open to AI/ML Engineer roles (remote friendly)
+  Sri Ganganagar, Rajasthan, India (IST) | Open to AI/ML Engineer roles (remote friendly)
 </p>
 
 <p align="center">
