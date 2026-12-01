@@ -27,7 +27,7 @@
 
 ## Currently
 
-- Learning LLM evaluation, LangChain and AWS deployment by shipping real projects
+- Learning LLM evaluation, LangChain and GCP deployment
 - Organizer at GDG ADYPU and Secretary of the MINDS AI/ML Club
 
 ---
