@@ -57,9 +57,9 @@ Semantic code intelligence platform with hybrid search, AST parsing, PR risk sco
 ## Tech I Use
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,ts,js,react,next,nodejs,express,postgres,prisma,mongodb,redis,elasticsearch,docker,mysql,git" alt="Skills"/>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,ts,js,react,next,nodejs,express,postgres,prisma,mongodb,redis,elasticsearch,docker,mysql,git,gcp" alt="Skills"/>
 </p>
 
-Also learning: LangChain, LangGraph, GCP, LLM evals
+Also learning: LangChain, LangGraph, LLM evals
 
 ---
