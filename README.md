@@ -27,7 +27,7 @@
 
 ## Currently
 
-- Learning LLM evaluation, LangChain and GCP deployment
+- Learning LLM evaluation and LangChain
 - Organizer at GDG ADYPU and Secretary of the MINDS AI/ML Club
 
 ---
