@@ -1,0 +1,29 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "contributor",
+    "name": "Devaansh Kathuria",
+    "email": "devaanshkathuria@gmail.com",
+    "description": "I am a computer science student in Pune, India, contributing independently to open-source database clients. I have contributed merged fixes and tests for sparse vectors in pgvector-java (#24), pgvector-dotnet (#69) and pgvector-rust (#30). The .NET fix corrected a reader that consumed six bytes of a twelve-byte header. I added a regression test and verified the export on two versions of Npgsql. See https://github.com/pgvector/pgvector-dotnet/pull/69, https://github.com/pgvector/pgvector-java/pull/24 and https://github.com/pgvector/pgvector-rust/pull/30. This request supports my own work. I do not represent the pgvector project.",
+    "webpageUrl": { "url": "https://github.com/DevaanshKathuria" }
+  },
+  "funding": {
+    "channels": [
+      { "guid": "inr-bank", "type": "bank", "description": "Bank details will be provided privately if the proposal is approved." }
+    ],
+    "plans": [
+      {
+        "guid": "sparsevec-client-tests",
+        "status": "active",
+        "name": "Shared sparse vector tests for pgvector clients",
+        "description": "I request INR 75,000 for 120 hours of independent contributor work over three months, provisionally February to April 2027. A sparse vector can cross the same database boundary through several language clients. A shared set of small examples will let maintainers reproduce a discrepancy without rebuilding the same test data in each language. Month 1 (INR 20,000, 32 hours): review existing coverage, request feedback and publish 12 versioned cases with reference outputs, including round trips, empty values and malformed counts. Month 2 (INR 35,000, 56 hours): build Java, Rust and .NET runners, a pinned PostgreSQL/pgvector environment, one local command and CI. Each of 36 case/client pairs will record a result or explain an unsupported path. Month 3 (INR 20,000, 32 hours): release the MIT-licensed suite, document supported versions and intentional differences, offer focused upstream tests for confirmed gaps and publish a FOSS United forum walkthrough showing first-time contributors how to turn a discrepancy into a regression test. I will join remote progress check-ins. Success is a reproducible release and documented coverage, independent of upstream merge decisions. After the grant, the contribution guide will let other client authors reuse the cases or add runners.",
+        "amount": 75000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": ["inr-bank"]
+      }
+    ]
+  }
+}
