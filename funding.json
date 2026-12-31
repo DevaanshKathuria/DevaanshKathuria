@@ -9,6 +9,17 @@
     "description": "I am a computer science student in Pune, India, contributing independently to open-source database clients. I have contributed merged fixes and tests for sparse vectors in pgvector-java (#24), pgvector-dotnet (#69) and pgvector-rust (#30). The .NET fix corrected a reader that consumed six bytes of a twelve-byte header. I added a regression test and verified the export on two versions of Npgsql. See https://github.com/pgvector/pgvector-dotnet/pull/69, https://github.com/pgvector/pgvector-java/pull/24 and https://github.com/pgvector/pgvector-rust/pull/30. This request supports my own work. I do not represent the pgvector project.",
     "webpageUrl": { "url": "https://github.com/DevaanshKathuria" }
   },
+  "projects": [
+    {
+      "guid": "pgvector-sparsevec-tests",
+      "name": "Shared sparse vector tests for pgvector clients",
+      "description": "I propose a shared set of sparse vector regression tests for Java, Rust and .NET. A contributor will be able to run the same 12 cases in each client and compare results or see which operations are unsupported. My profile repository hosts this proposal. I plan to release the test suite under the MIT license. This is an independent contribution to the pgvector ecosystem.",
+      "webpageUrl": { "url": "https://github.com/DevaanshKathuria/DevaanshKathuria/blob/main/funding.json" },
+      "repositoryUrl": { "url": "https://github.com/DevaanshKathuria/DevaanshKathuria" },
+      "licenses": ["spdx:MIT"],
+      "tags": ["postgresql", "pgvector", "testing", "database", "developer-tools"]
+    }
+  ],
   "funding": {
     "channels": [
       { "guid": "inr-bank", "type": "bank", "description": "Bank details will be provided privately if the proposal is approved." }
