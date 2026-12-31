@@ -61,5 +61,4 @@ Semantic code intelligence platform with hybrid search, AST parsing, PR risk sco
 </p>
 
 Also learning: LangChain, LangGraph, LLM evals
-
 ---
