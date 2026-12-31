@@ -13,7 +13,7 @@
     {
       "guid": "pgvector-sparsevec-tests",
       "name": "Shared sparse vector tests for pgvector clients",
-      "description": "I propose a shared set of sparse vector regression tests for Java, Rust and .NET. A contributor will be able to run the same 12 cases in each client and compare results or see which operations are unsupported. My profile repository hosts this proposal. I plan to release the test suite under the MIT license. This is an independent contribution to the pgvector ecosystem.",
+      "description": "My profile repository hosts this independent proposal for a shared set of pgvector sparse vector tests. I will review existing tests, request feedback and publish 12 versioned examples with expected results for round trips, empty values and malformed counts. One local command will run the suite against pinned PostgreSQL and pgvector versions. The report will compare results across Java, Rust and .NET, explain unsupported paths and document intentional differences. I will offer upstream tests for confirmed gaps and show first-time contributors how to turn a discrepancy into a regression test. A reproducible release and documented coverage will measure success.",
       "webpageUrl": { "url": "https://github.com/DevaanshKathuria/DevaanshKathuria/blob/main/funding.json" },
       "repositoryUrl": { "url": "https://github.com/DevaanshKathuria/DevaanshKathuria" },
       "licenses": ["spdx:MIT"],
@@ -29,7 +29,7 @@
         "guid": "sparsevec-client-tests",
         "status": "active",
         "name": "Shared sparse vector tests for pgvector clients",
-        "description": "I request INR 75,000 for 120 hours of independent contributor work over three months, provisionally February to April 2027. A sparse vector can cross the same database boundary through several language clients. A shared set of small examples will let maintainers reproduce a discrepancy without rebuilding the same test data in each language. Month 1 (INR 20,000, 32 hours): review existing coverage, request feedback and publish 12 versioned cases with reference outputs, including round trips, empty values and malformed counts. Month 2 (INR 35,000, 56 hours): build Java, Rust and .NET runners, a pinned PostgreSQL/pgvector environment, one local command and CI. Each of 36 case/client pairs will record a result or explain an unsupported path. Month 3 (INR 20,000, 32 hours): release the MIT-licensed suite, document supported versions and intentional differences, offer focused upstream tests for confirmed gaps and publish a FOSS United forum walkthrough showing first-time contributors how to turn a discrepancy into a regression test. I will join remote progress check-ins. Success is a reproducible release and documented coverage, independent of upstream merge decisions. After the grant, the contribution guide will let other client authors reuse the cases or add runners.",
+        "description": "INR 75,000 for 120 hours at INR 625/hour, February–April 2027. February (32h, INR 20,000): publish 12 reference cases. March (56h, INR 35,000): build Java, Rust and .NET runners and CI, and report all 36 case/client results. April (32h, INR 20,000): release the MIT suite and guide, offer regression tests upstream and publish a FOSS United forum walkthrough. I will attend remote check-ins. The release will let other client authors add runners independently of upstream merge decisions.",
         "amount": 75000,
         "currency": "INR",
         "frequency": "one-time",
